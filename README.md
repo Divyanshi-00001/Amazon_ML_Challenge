@@ -274,5 +274,3 @@ Some of these ideas come from reading a public write-up of another team's soluti
 **Team PrecisionPack** · Amazon ML Challenge 2026 · MIT licence
 
 </div>
-#   A m a z o n _ M L _ C h a l l e n g e  
- 
