@@ -1,0 +1,10 @@
+# data and outputs are large and must not be committed
+data/*
+!data/.gitkeep
+output/*.tsv
+output/_part_*
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+*.zip

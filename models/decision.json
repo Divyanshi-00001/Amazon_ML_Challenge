@@ -1,0 +1,4 @@
+{
+ "threshold": 0.8,
+ "note": "0.75 maximised the 5%-density validation split; 0.80 maximised macro-F0.5 on a 3x denser labelled slice (flat optimum 0.7-0.9). Real test density is higher still, so 0.80 is used."
+}

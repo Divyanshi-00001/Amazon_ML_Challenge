@@ -1,0 +1,6 @@
+lightgbm==4.7.0
+polars==2.2.0
+rapidfuzz==4.0.1
+unidecode==1.4.0
+numpy==2.5.3
+pyarrow==26.0.1
